@@ -10,7 +10,7 @@ dadurch erreichbar — die Seekarte muss nach einem HA-Update/-Neustart **nicht*
 
 ## Installation
 1. Einstellungen → Add-ons → Add-on-Store → oben rechts ⋮ → **Repositories**
-   → `https://github.com/surfer2005/kai-homeassistant` hinzufügen.
+   → `https://github.com/bsb-kai/kai-homeassistant` hinzufügen.
 2. Add-on **„KAI NMEA Bridge"** installieren.
 3. Reiter **Konfiguration**: die GPS-Entities des Schiffs eintragen
    (`latitude_entity`, `longitude_entity`, optional `speed_entity`/`heading_entity`,

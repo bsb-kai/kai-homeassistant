@@ -5,7 +5,7 @@ description: >-
   NMEA-0183 über TCP aus Home-Assistant-GPS-Werten für Seekarte/Plotter.
   Läuft als eigener Dienst und übersteht Neustarts von Home Assistant Core
   (die Verbindung der Seekarte bleibt bestehen, kein erneutes Speichern nötig).
-url: https://github.com/surfer2005/kai-homeassistant/tree/main/kai-nmea
+url: https://github.com/bsb-kai/kai-homeassistant/tree/main/kai-nmea
 arch:
   - aarch64
   - amd64
